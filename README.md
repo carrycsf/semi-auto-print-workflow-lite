@@ -4,7 +4,7 @@
 
 A lightweight PDF preflight skill for printing professionals, graphic designers and production operators using Codex.
 
-**Release status: HOLD — private preview pending ownership and licensing clearance.**
+**Release status: V1.0 — Freeware for personal and commercial use.**
 
 ## Features
 
@@ -93,7 +93,7 @@ Always verify artwork and preflight results before production.
 
 ## License
 
-Intended for free distribution upon final approval. Refer to LICENSE-DRAFT.md and THIRD_PARTY_NOTICES.md.
+Lite V1.0 is distributed under the S-Logic Studio Freeware License. Refer to LICENSE.md and THIRD_PARTY_NOTICES.md for full terms and conditions.
 
 ## About S-Logic Studio
 
