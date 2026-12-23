@@ -1,13 +1,43 @@
-# Lite V1.0 distribution license — draft only
+# S-Logic Studio — Lite V1.0 Freeware License
 
-HOLD. This draft grants no permission. Confirm ownership, scope, hosting terms and effective date before adopting any license.
+Copyright © 2026 S-Logic Studio (project brand of the individual rights holder).
 
-## Proposed terms
+**DRAFT — HOLD pending ownership confirmation and final approval. This draft grants no permission until formally adopted.**
 
-Copyright [year] [confirmed rights holder].
+## 1. Permitted Use
 
-The rights holder permits anyone to use Lite V1.0 without charge for personal or internal business work, including customer print jobs, and to modify it privately. Recipients may share complete, unchanged copies at no charge with this license and all notices intact.
+Upon adoption of this license, users may download, install and use Lite V1.0 free of charge for personal and internal commercial purposes, including customer print jobs.
 
-This permission excludes resale of the software, distribution of modified versions and use of branding to imply endorsement. No rights to Basic, Pro or third-party software are granted. Third-party terms remain separate. Users retain their rights in their artwork and reports.
+Users may modify the software for their own private use.
 
-The software is provided as is, without warranty to the extent permitted by law. Operators must independently verify production decisions. Mandatory statutory rights remain unaffected.
+## 2. Redistribution
+
+Complete, unchanged copies may be shared free of charge, provided this license and all third-party notices remain intact.
+
+Viewing and forking on GitHub are permitted in accordance with GitHub's Terms of Service.
+
+## 3. Restrictions
+
+Except for rights granted under applicable GitHub Terms of Service or mandatory law, users may not:
+
+- Sell or resell the software.
+- Distribute modified versions without written permission.
+- Use S-Logic Studio branding to imply endorsement or affiliation.
+
+## 4. Paid Editions
+
+This license applies only to Lite V1.0. It does not grant any rights to S-Logic Studio Basic or Pro editions.
+
+## 5. Third-Party Components
+
+Third-party components remain subject to their respective licenses. Refer to THIRD_PARTY_NOTICES.md.
+
+## 6. Warranty and Responsibility
+
+The software is provided as is, without warranty to the extent permitted by applicable law.
+
+Users must independently verify preflight results before print production. Mandatory statutory rights remain unaffected.
+
+Users retain their existing rights in their artwork and generated reports.
+
+All rights not expressly granted are reserved.
