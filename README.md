@@ -73,7 +73,7 @@ Dimensions account for page rotation. Orientation uses CropBox, with MediaBox as
 | Cut PDF | No | No | Optional |
 | JPEG/TIFF input | No | No | Yes |
 | Workflow presets | No | No | Yes |
-| Price | Free upon release | USD 10.90 | USD 16.90 |
+| Price | Free | USD 10.90 | USD 16.90 |
 
 ## Upgrade Your Workflow
 
