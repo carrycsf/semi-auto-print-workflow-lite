@@ -2,11 +2,11 @@
 
 Copyright © 2026 S-Logic Studio (project brand of the individual rights holder).
 
-**DRAFT — HOLD pending ownership confirmation and final approval. This draft grants no permission until formally adopted.**
+
 
 ## 1. Permitted Use
 
-Upon adoption of this license, users may download, install and use Lite V1.0 free of charge for personal and internal commercial purposes, including customer print jobs.
+Users may download, install and use Lite V1.0 free of charge for personal and internal commercial purposes, including customer print jobs.
 
 Users may modify the software for their own private use.
 
